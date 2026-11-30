@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPTCS | Property &amp; Property Tax Consultancy Services — Expertise Delivered</title>
+  <meta name="description" content="Registered statutory consultancy in Bengaluru, Karnataka specializing in Property Tax Assessment, E-Swathu (Form 11A & 11B), Land Conversion, K.A.T., Lokayukta, and Departmental Enquiry Defense." />
+
+  <!-- Google Fonts: Playfair Display (Institutional Serif), Inter (Clean UI), Noto Sans Kannada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Design Tokens matching PPTCS Brand & Civic Authority Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Kannada', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            kannada: ['Noto Sans Kannada', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#071426',
+              900: '#0C213D',
+              800: '#133159',
+              700: '#1B4378',
+            },
+            civic: {
+              blue: '#0E76BC',
+              terracotta: '#A9442A',
+              saffron: '#E87A1E',
+              gold: '#C6923A',
+              cream: '#FAF8F5',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP STATUTORY & REGISTRATION BAR                                   -->
+  <!-- ===================================================================== -->
+  <div class="bg-navy-950 text-slate-200 text-xs border-b border-navy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+      <!-- Official Registration Credentials -->
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-300">
+        <span class="inline-flex items-center gap-1.5 font-medium text-amber-400">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Govt. &amp; Statutory Advisory
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span>Regd No.: <strong class="text-white font-semibold">30/73/CE/0182/2024</strong></span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline">Udyam: <strong class="text-white font-semibold">UDYAM-KR-03-0560076</strong></span>
+        <span class="hidden xl:inline text-slate-600">|</span>
+        <span class="hidden xl:inline">GSTIN: <strong class="text-white font-semibold">29BBFPJ1660N1ZB</strong></span>
+      </div>
+
+      <!-- Direct Helpline & Language Switcher -->
+      <div class="flex flex-wrap items-center justify-between lg:justify-end gap-4">
+        <div class="flex items-center gap-3">
+          <a href="tel:08023566390" class="hover:text-amber-400 transition-colors inline-flex items-center gap-1">
+            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            080-23566390
+          </a>
+          <span class="text-slate-600">/</span>
+          <a href="tel:+919900299000" class="hover:text-amber-400 transition-colors font-medium text-white">+91 99002 99000</a>
+        </div>
+
+        <!-- Bilingual Switcher Button (English / Kannada) -->
+        <button id="langToggleBtn" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 bg-navy-800 hover:bg-navy-700 text-amber-300 border border-navy-700 px-2.5 py-1 rounded-md text-xs font-medium transition-all cursor-pointer" title="Switch interface highlights between English and Kannada">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
+          <span id="langToggleLabel">ಕನ್ನಡ ಆವೃತ್ತಿ (Kannada)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. STICKY INSTITUTIONAL HEADER & NAVIGATION                           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <!-- Decorative Civic Tricolor/Brand Accent Strip -->
+    <div class="h-1 w-full bg-gradient-to-r from-civic-saffron via-civic-gold to-civic-blue"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo & Identity -->
+        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+          <!-- Custom SVG Vector Emblem faithfully inspired by PPTCS Official Logo -->
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-50 border border-slate-200 p-1.5 shadow-sm group-hover:shadow transition-all flex-shrink-0">
+            <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PPTCS Emblem">
+              <!-- High-rise Towers -->
+              <path d="M44 56V16L62 6V52L44 56Z" fill="#334155"/>
+              <path d="M62 6L78 15V62L62 52V6Z" fill="#0E76BC"/>
+              <rect x="65" y="18" width="2.5" height="32" fill="#E2E8F0"/>
+              <rect x="70" y="21" width="2.5" height="33" fill="#E2E8F0"/>
+              <path d="M24 68V36L40 27V58L24 68Z" fill="#475569"/>
+              <path d="M82 65V32L96 40V72L82 65Z" fill="#475569"/>
+              <rect x="86" y="42" width="2" height="22" fill="#E2E8F0"/>
+              <rect x="91" y="45" width="2" height="22" fill="#E2E8F0"/>
+              <!-- Gabled Roof & Sweeping Foundation Arc -->
+              <path d="M16 74L60 44L104 76C94 98 72 112 46 110C26 108 12 92 10 72C16 86 32 98 54 98C72 98 86 90 93 78L60 54L16 74Z" fill="#A9442A"/>
+              <!-- 4-Pane Window -->
+              <rect x="52" y="67" width="6" height="6" rx="1" fill="#1E293B"/>
+              <rect x="61" y="67" width="6" height="6" rx="1" fill="#0E76BC"/>
+              <rect x="52" y="76" width="6" height="6" rx="1" fill="#0E76BC"/>
+              <rect x="61" y="76" width="6" height="6" rx="1" fill="#1E293B"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-navy-900">PPTCS<sup class="text-xs font-semibold text-slate-500 ml-0.5">®</sup></span>
+              <span class="hidden sm:inline-block text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">Expertise Delivered</span>
+            </div>
+            <p id="brandSubtitle" class="text-xs sm:text-sm font-medium text-slate-600 leading-tight">Property &amp; Property Tax Consultancy Services</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+          <a href="#about" class="hover:text-navy-900 transition-colors py-2">About &amp; Leadership</a>
+          <a href="#services" class="hover:text-navy-900 transition-colors py-2">Services &amp; Solutions</a>
+          <a href="#team" class="hover:text-navy-900 transition-colors py-2">Consulting Panel</a>
+          <a href="#pricing" class="hover:text-navy-900 transition-colors py-2">Retainer Plans</a>
+          <a href="#offices" class="hover:text-navy-900 transition-colors py-2">Offices</a>
+        </nav>
+
+        <!-- Primary Action & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <button onclick="openRegistrationModal('90-Day Standard Retainer', 9999)" class="hidden sm:inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold px-4 py-2.5 rounded-lg shadow-sm hover:shadow transition-all cursor-pointer">
+            <span>Book Consultation</span>
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100 border border-slate-200 cursor-pointer" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About &amp; Leadership</a>
+      <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Services &amp; Solutions</a>
+      <a href="#team" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Consulting Panel</a>
+      <a href="#pricing" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Retainer Plans &amp; Fees</a>
+      <a href="#offices" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Offices &amp; Contact</a>
+      <div class="pt-2">
+        <button onclick="toggleMobileMenu(); openRegistrationModal('90-Day Standard Retainer', 9999)" class="w-full bg-navy-900 text-white font-semibold py-3 rounded-lg shadow">
+          Choose a Plan &amp; Register
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 3. HERO SECTION WITH 3-STEP WORKFLOW & STATUTORY CASE NAVIGATOR       -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+    <!-- Subtle Architectural Grid Overlay -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 28px 28px;"></div>
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-civic-blue/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -left-24 bottom-0 w-80 h-80 rounded-full bg-civic-saffron/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Authoritative Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm text-amber-300 text-xs sm:text-sm font-medium">
+            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span id="heroBadge">Karnataka Statutory Tax, E-Swathu &amp; Administrative Legal Advisory</span>
+          </div>
+
+          <h1 id="heroTitle" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight text-white">
+            Authoritative Counsel on <span class="text-amber-400">Property Tax</span>, E-Swathu &amp; Public Service Law
+          </h1>
+
+          <p id="heroDesc" class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+            Led by former RDPR department specialists, retired judges, and legal advisors—delivering precise capital-value tax assessments, Form 11A &amp; 11B solutions, and defense representation before K.A.T., Lokayukta, and Appellate Authorities.
+          </p>
+
+          <!-- Official 3-Step Client Onboarding Process (From PPTCS Brochure Page 2) -->
+          <div class="bg-white/5 border border-white/15 rounded-xl p-4 sm:p-5 backdrop-blur-sm">
+            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold mb-3">Simple 3-Step Engagement Process</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="flex items-center gap-3 bg-navy-950/60 p-3 rounded-lg border border-white/10">
+                <span class="w-7 h-7 rounded-full bg-civic-saffron text-white font-bold text-sm flex items-center justify-center flex-shrink-0">1</span>
+                <span class="text-sm font-medium text-white">Choose Your Plan</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/60 p-3 rounded-lg border border-white/10">
+                <span class="w-7 h-7 rounded-full bg-civic-blue text-white font-bold text-sm flex items-center justify-center flex-shrink-0">2</span>
+                <span class="text-sm font-medium text-white">Fill Out &amp; Register</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/60 p-3 rounded-lg border border-white/10">
+                <span class="w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center flex-shrink-0">3</span>
+                <span class="text-sm font-medium text-white">Get Expert Solution</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+            <a href="#pricing" class="inline-flex items-center justify-center gap-2 bg-civic-saffron hover:bg-orange-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-orange-950/30 transition-all text-center">
+              <span>View Retainer Plans (From ₹4,999)</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold px-6 py-3.5 rounded-xl transition-all text-center">
+              <span>Explore 11 Key Solutions</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Statutory Case & Jurisdiction Navigator -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-slate-100 border-b border-slate-200 px-6 py-4 flex items-center justify-between">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-civic-blue">Interactive Advisory Desk</span>
+                <h2 class="text-lg font-bold text-navy-900">Find Your Statutory Pathway</h2>
+              </div>
+              <span class="w-9 h-9 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </span>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div>
+                <label for="navEntity" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">1. Select Stakeholder / Property Type</label>
+                <select id="navEntity" onchange="updatePathwayRecommendation()" class="w-full rounded-lg border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-civic-blue focus:bg-white focus:outline-none">
+                  <option value="gp_owner">Residential / Commercial Property Owner (Gram Panchayat)</option>
+                  <option value="industry">Industrial Unit / SEZ / Solar &amp; Wind / Apartment Complex</option>
+                  <option value="developer">Layout Developer / Land Conversion Applicant</option>
+                  <option value="official">Government Official / Panchayat Employee</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="navIssue" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">2. Primary Regulatory Challenge</label>
+                <select id="navIssue" onchange="updatePathwayRecommendation()" class="w-full rounded-lg border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-civic-blue focus:bg-white focus:outline-none">
+                  <option value="eswathu">E-Swathu Form 11A / 11B Block or Khata Record Issue</option>
+                  <option value="tax_audit">Excessive Property Tax Notice / Schedule-IV Valuation Audit</option>
+                  <option value="legal_defense">Lokayukta / Departmental Enquiry / K.A.T. / Appeal Case</option>
+                  <option value="layout">Layout Plan Approval / Audit &amp; Accounts Compliance</option>
+                </select>
+              </div>
+
+              <!-- Dynamic Output Box -->
+              <div id="pathwayResultBox" class="bg-civic-cream border border-amber-200 rounded-xl p-4 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase tracking-wider text-civic-terracotta">Recommended Action</span>
+                  <span id="pathwayTierBadge" class="text-xs font-semibold bg-navy-900 text-white px-2 py-0.5 rounded">90-Day Plan</span>
+                </div>
+                <p id="pathwaySummary" class="text-sm text-slate-700 leading-relaxed">
+                  <strong>E-Swathu &amp; Swathu Vahi Verification:</strong> Our departmental software &amp; revenue specialists audit Form 9/11A/11B records against RDPR circulars and draft formal representations.
+                </p>
+              </div>
+
+              <button id="pathwayActionBtn" onclick="openRegistrationModal('90-Day Retainer Plan', 9999)" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-semibold py-3 px-4 rounded-xl shadow transition-all flex items-center justify-center gap-2 cursor-pointer">
+                <span>Proceed with Recommended Plan</span>
+                <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CREDIBILITY & STATEWIDE TRACK RECORD METRICS                       -->
+  <!-- ===================================================================== -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 text-center sm:text-left">
+          <div class="text-2xl sm:text-3xl font-extrabold text-navy-900">55,000<span class="text-civic-saffron">+</span></div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-700 mt-1">Officials &amp; Staff Trained</div>
+          <p class="text-xs text-slate-500 mt-0.5">Across Zilla &amp; Taluk Panchayats</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 text-center sm:text-left">
+          <div class="text-2xl sm:text-3xl font-extrabold text-navy-900">201<span class="text-civic-blue">+</span></div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-700 mt-1">State Workshops Conducted</div>
+          <p class="text-xs text-slate-500 mt-0.5">Including ANSSIRD State Institute</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 text-center sm:text-left">
+          <div class="text-2xl sm:text-3xl font-extrabold text-navy-900">10<span class="text-civic-saffron">+ Yrs</span></div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-700 mt-1">Statutory &amp; Tax Mastery</div>
+          <p class="text-xs text-slate-500 mt-0.5">Karnataka Vikas Published Authors</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 text-center sm:text-left">
+          <div class="text-2xl sm:text-3xl font-extrabold text-navy-900">11<span class="text-civic-blue"> Panels</span></div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-700 mt-1">Multidisciplinary Experts</div>
+          <p class="text-xs text-slate-500 mt-0.5">Retired Judges, CAs &amp; Engineers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. ABOUT PPTCS, LEADERSHIP & WORKING PRINCIPLES                       -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Institutional Overview & Leadership Card -->
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-civic-blue">About Our Institution</span>
+            <h2 id="aboutHeading" class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+              Bridging Public Administration, Statutory Law &amp; Property Rights
+            </h2>
+          </div>
+
+          <p class="text-slate-600 leading-relaxed text-base">
+            <strong>Property and Property Tax Consultancy Services (PPTCS)</strong> is a registered advisory organization established to deliver value-based opinions on Property Tax, E-Swathu, and Gram Panchayat &amp; Municipal services across Karnataka.
+          </p>
+
+          <p class="text-slate-600 leading-relaxed text-base">
+            Comprising experienced departmental professionals, subject matter experts, and legal advisors, we interpret complex Acts, Rules, Bye-Laws, Government Orders, Notifications, and Circulars—enabling officials, property owners, and corporate entities to navigate property records and administrative procedures with total clarity.
+          </p>
+
+          <!-- Managing Director Profile Card -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1.5 h-full bg-civic-saffron"></div>
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center font-serif text-2xl font-bold flex-shrink-0 shadow">
+                KGJ
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-bold text-navy-900">K. G. Jagadeesh <span class="text-sm font-normal text-slate-500">(B.Com)</span></h3>
+                  <span class="text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-0.5 rounded-full">Managing Director</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                  Former Assistant Project Officer, Karnataka Rural Development &amp; Panchayat Raj (RDPR) Commissionerate • Regular Columnist in <em>Karnataka Vikasa</em> Magazine • Keynote Resource Person for State Panchayat Tax Webinars &amp; Workshops.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 4 Working Principles (From PPTCS Brochure Page 4) -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-navy-900">Our Four Working Principles</h3>
+            <span class="text-xs font-medium text-slate-500">Institutional Charter</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Principle 1 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:border-civic-blue transition-colors">
+              <div class="w-10 h-10 rounded-lg bg-blue-50 text-civic-blue flex items-center justify-center mb-3.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </div>
+              <h4 class="font-bold text-navy-900 text-base">Professional Advice</h4>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Delivering authoritative professional guidance through expert consultants on high-stakes actions in public works and property administration.
+              </p>
+            </div>
+
+            <!-- Principle 2 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:border-civic-saffron transition-colors">
+              <div class="w-10 h-10 rounded-lg bg-orange-50 text-civic-saffron flex items-center justify-center mb-3.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+              </div>
+              <h4 class="font-bold text-navy-900 text-base">Problem Solving</h4>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Resolving bottlenecks in public services by applying deep mastery of departmental Acts, Rules, Bye-Laws, and Government Circulars.
+              </p>
+            </div>
+
+            <!-- Principle 3 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-600 transition-colors">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center mb-3.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/></svg>
+              </div>
+              <h4 class="font-bold text-navy-900 text-base">Communication Process</h4>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Direct collaboration with advisors via face-to-face meetings, phone, email, WhatsApp, and video conferences for prompt resolution.
+              </p>
+            </div>
+
+            <!-- Principle 4 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:border-civic-terracotta transition-colors">
+              <div class="w-10 h-10 rounded-lg bg-red-50 text-civic-terracotta flex items-center justify-center mb-3.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+              </div>
+              <h4 class="font-bold text-navy-900 text-base">Legal &amp; Defense Assistance</h4>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Comprehensive defensive representation and legal strategy through seasoned advocates, retired judges, and inquiry specialists.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. KEY SOLUTIONS & SERVICES (FILTERABLE PRACTICE AREAS)               -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-civic-saffron">Practice Areas &amp; Mandate</span>
+        <h2 id="servicesHeading" class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+          Comprehensive Statutory Solutions &amp; Services
+        </h2>
+        <p class="text-slate-600 text-base">
+          From Gram Panchayat E-Swathu regularization and capital-value tax audits to K.A.T., High Court, and Lokayukta defense proceedings.
+        </p>
+      </div>
+
+      <!-- Interactive Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mt-8 mb-10">
+        <button onclick="filterServices('all', this)" class="service-tab active px-4 py-2.5 rounded-lg text-sm font-semibold bg-navy-900 text-white shadow-sm transition-all cursor-pointer">
+          All Key Solutions (11)
+        </button>
+        <button onclick="filterServices('tax', this)" class="service-tab px-4 py-2.5 rounded-lg text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+          Property Tax &amp; E-Swathu
+        </button>
+        <button onclick="filterServices('legal', this)" class="service-tab px-4 py-2.5 rounded-lg text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+          Legal, K.A.T. &amp; Lokayukta Defense
+        </button>
+        <button onclick="filterServices('admin', this)" class="service-tab px-4 py-2.5 rounded-lg text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+          Layout, Audit &amp; Training
+        </button>
+      </div>
+
+      <!-- 11 Key Solutions Grid (Directly from PPTCS Brochure Pages 7 & 8) -->
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- 1. Property Tax & Fees Calculation -->
+        <div data-category="tax" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-blue-100 text-navy-900">Tax &amp; Valuation</span>
+              <span class="text-xs font-mono text-slate-400">01</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Property Tax &amp; Fees Calculation</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Accurate capital-value property tax computation under Schedule-IV of the Karnataka Gram Swaraj &amp; Panchayat Raj Act, Section 45B Stamp Act guidance values, and PWD depreciation rules.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Schedule-IV &amp; PWD Compliant</span>
+            <button onclick="prefillInquiry('Property Tax & Fees Calculation')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 2. E-Swathu Form 11A & 11B Issues -->
+        <div data-category="tax" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-100 text-amber-900">E-Swathu Portal</span>
+              <span class="text-xs font-mono text-slate-400">02</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">E-Swathu Form 11A &amp; 11B Issues</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              End-to-end resolution for blocked, pending, or disputed Form 9, Form 11A, and Form 11B digital property records in Gram Panchayats to ensure valid registration compliance.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Form 9 / 11A / 11B Resolution</span>
+            <button onclick="prefillInquiry('E-Swathu Form 11A & 11B Issues')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 3. Property Survey & Classifications -->
+        <div data-category="tax" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-blue-100 text-navy-900">Field &amp; Records</span>
+              <span class="text-xs font-mono text-slate-400">03</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Property Survey &amp; Classifications</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Technical measurement, plinth area verification, and statutory classification of residential, commercial, industrial, high-rise, and vacant properties.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Residential, Industrial &amp; Commercial</span>
+            <button onclick="prefillInquiry('Property Survey & Classifications')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 4. Property & Property Tax Records -->
+        <div data-category="tax" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-blue-100 text-navy-900">Swathu Vahi</span>
+              <span class="text-xs font-mono text-slate-400">04</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Property &amp; Property Tax Records</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Representation services for accurate property ledger (<em>Swathu Vahi</em>) maintenance, mutation entries, khata transfers, and demand register verification in Gram Panchayats.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Demand Register &amp; Mutation</span>
+            <button onclick="prefillInquiry('Property & Property Tax Records')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 5. Lay-out Plan Approval Procedure -->
+        <div data-category="admin" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-900">Town Planning</span>
+              <span class="text-xs font-mono text-slate-400">05</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Lay-out Plan Approval Procedure</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Advisory on layout plan approvals, agricultural-to-non-agricultural conversion (<em>Bhoo Parivarthane</em>), site release compliance, and unapproved layout circulars.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>LPA / BDA / Panchayat Compliance</span>
+            <button onclick="prefillInquiry('Lay-out Plan Approval Procedure')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 6. K.A.T. & High Court Cases -->
+        <div data-category="legal" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-900">Judicial &amp; Tribunal</span>
+              <span class="text-xs font-mono text-slate-400">06</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">K.A.T. &amp; High Court Cases</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Expert legal strategy, statutory documentation, and representation support for matters before the Karnataka Administrative Tribunal (K.A.T.) and Hon'ble High Court.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Litigation Strategy &amp; Drafting</span>
+            <button onclick="prefillInquiry('K.A.T. & High Court Cases')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 7. Departmental Enquiry Cases -->
+        <div data-category="legal" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-900">Service Defense</span>
+              <span class="text-xs font-mono text-slate-400">07</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Departmental Enquiry Cases</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Specialized defensive assistance, reply drafting, and procedural representation for officials and staff facing disciplinary or departmental inquiries.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Retired Judges &amp; Inquiry Specialists</span>
+            <button onclick="prefillInquiry('Departmental Enquiry Cases')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 8. Lokayukta Enquiry Cases -->
+        <div data-category="legal" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-900">Vigilance Defense</span>
+              <span class="text-xs font-mono text-slate-400">08</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Lokayukta Enquiry Cases</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Structured legal defense, documentary evidence compilation, and representation in Karnataka Lokayukta disciplinary and vigilance proceedings.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Disciplinary Proceeding Defense</span>
+            <button onclick="prefillInquiry('Lokayukta Enquiry Cases')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 9. Appellate & Grievance Redressal Authority Cases -->
+        <div data-category="legal" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-900">Statutory Appeals</span>
+              <span class="text-xs font-mono text-slate-400">09</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Appellate &amp; Grievance Redressal</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Providing legal experts for appeals under Section 202 against arbitrary tax assessments, penalty demands, and Grievance Redressal Authority hearings.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Section 202 Tax Dispute Appeals</span>
+            <button onclick="prefillInquiry('Appellate & Grievance Redressal Cases')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 10. Budget, Accounts & Audit System -->
+        <div data-category="admin" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-900">Finance &amp; Audit</span>
+              <span class="text-xs font-mono text-slate-400">10</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Budget, Accounts &amp; Audit System</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Institutional guidance on Panchayat and local body budgeting, accounting systems, audit objection compliance, and corporate balance-sheet asset tax schedules.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>Chartered Accountant Verified</span>
+            <button onclick="prefillInquiry('Budget, Accounts & Audit System')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 11. Training, Workshops & Publications -->
+        <div data-category="admin" class="service-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-navy-700 hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-900">Capacity Building</span>
+              <span class="text-xs font-mono text-slate-400">11</span>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Workshops, Seminars &amp; Publications</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Organizing training workshops, public lectures, and publishing authoritative papers, periodicals, books, and e-learning materials on Acts, Rules &amp; Circulars.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-medium text-civic-blue">
+            <span>For Officials, Corporates &amp; RWAs</span>
+            <button onclick="prefillInquiry('Workshops, Seminars & Publications')" class="hover:underline cursor-pointer">Consult &rarr;</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. SECTORS SERVED & KARNATAKA DISTRICT FOOTPRINT                      -->
+  <!-- ===================================================================== -->
+  <section class="py-16 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Proven Field Experience</span>
+          <h2 class="font-serif text-3xl font-bold text-white">
+            Complex Infrastructure &amp; Institutional Tax Resolutions
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Our consultants have resolved intricate property tax valuations and compliance mandates for major public and private infrastructure assets across Karnataka in strict accordance with statutory rules.
+          </p>
+          <div class="pt-2">
+            <p class="text-xs font-semibold uppercase tracking-wider text-amber-300 mb-2">Active Jurisdictions Across Karnataka</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Bengaluru Urban</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Bengaluru Rural</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Bengaluru South</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Mandya</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Dharwad</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Uttara Kannada</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Kalaburagi</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Belagavi</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Bagalkote</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Shivamogga</span>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs text-slate-200">Tumakuru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">✈️</div>
+            <div class="text-sm font-semibold text-white">Airports</div>
+            <div class="text-xs text-slate-400 mt-1">Aviation &amp; Terminal Zones</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🏭</div>
+            <div class="text-sm font-semibold text-white">Heavy Industries</div>
+            <div class="text-xs text-slate-400 mt-1">KIADB &amp; KSSIDC Units</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🏗️</div>
+            <div class="text-sm font-semibold text-white">Cement &amp; Sugar</div>
+            <div class="text-xs text-slate-400 mt-1">Manufacturing Plants</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">☀️</div>
+            <div class="text-sm font-semibold text-white">Solar &amp; Wind Mills</div>
+            <div class="text-xs text-slate-400 mt-1">MW Renewable Plants</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🏢</div>
+            <div class="text-sm font-semibold text-white">Commercial Hubs</div>
+            <div class="text-xs text-slate-400 mt-1">Malls, Tech Parks &amp; Hotels</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🏙️</div>
+            <div class="text-sm font-semibold text-white">High-Rise Apartments</div>
+            <div class="text-xs text-slate-400 mt-1">Floor Escalation &amp; Amenities</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🎓</div>
+            <div class="text-sm font-semibold text-white">Educational Campuses</div>
+            <div class="text-xs text-slate-400 mt-1">Universities &amp; Trusts</div>
+          </div>
+          <div class="bg-navy-800/80 border border-navy-700 p-4 rounded-xl text-center">
+            <div class="text-2xl mb-2">🏛️</div>
+            <div class="text-sm font-semibold text-white">Local Bodies</div>
+            <div class="text-xs text-slate-400 mt-1">Gram &amp; Taluk Panchayats</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. MULTIDISCIPLINARY CONSULTING PANEL (FROM BROCHURE PAGE 6)          -->
+  <!-- ===================================================================== -->
+  <section id="team" class="py-16 lg:py-24 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-civic-blue">Institutional Strength</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+          The Multidisciplinary Consulting Team
+        </h2>
+        <p class="text-slate-600 text-base">
+          Every client matter is evaluated through a coordinated panel combining judicial wisdom, departmental governance experience, financial auditing, and structural engineering.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-bold text-sm flex-shrink-0">01</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Retired Judge</h3>
+            <p class="text-xs text-slate-500">Judicial Review &amp; Legal Opinions</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-bold text-sm flex-shrink-0">02</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Retired Public Prosecutor</h3>
+            <p class="text-xs text-slate-500">Vigilance &amp; Criminal Law Defense</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-bold text-sm flex-shrink-0">03</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Chartered Accountant</h3>
+            <p class="text-xs text-slate-500">Asset Schedules, GST &amp; Audits</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-bold text-sm flex-shrink-0">04</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Property Tax Consultants</h3>
+            <p class="text-xs text-slate-500">Capital Value &amp; Assessment Experts</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-blue text-white flex items-center justify-center font-bold text-sm flex-shrink-0">05</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Retired Departmental Officers</h3>
+            <p class="text-xs text-slate-500">RDPR &amp; Revenue Administration</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-blue text-white flex items-center justify-center font-bold text-sm flex-shrink-0">06</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Professional Lawyers</h3>
+            <p class="text-xs text-slate-500">High Court, K.A.T. &amp; Civil Practice</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-blue text-white flex items-center justify-center font-bold text-sm flex-shrink-0">07</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Service Subject Specialists</h3>
+            <p class="text-xs text-slate-500">KCSR &amp; Panchayat Service Rules</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-blue text-white flex items-center justify-center font-bold text-sm flex-shrink-0">08</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Departmental Inquiry Experts</h3>
+            <p class="text-xs text-slate-500">Lokayukta &amp; Disciplinary Defense</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-saffron text-white flex items-center justify-center font-bold text-sm flex-shrink-0">09</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Departmental Software Experts</h3>
+            <p class="text-xs text-slate-500">E-Swathu &amp; Panchatantra Portals</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-civic-saffron text-white flex items-center justify-center font-bold text-sm flex-shrink-0">10</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Structural Design Engineers</h3>
+            <p class="text-xs text-slate-500">Plinth Area &amp; Building Valuation</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3.5 shadow-sm sm:col-span-2 lg:col-span-2">
+          <div class="w-10 h-10 rounded-lg bg-civic-saffron text-white flex items-center justify-center font-bold text-sm flex-shrink-0">11</div>
+          <div>
+            <h3 class="font-bold text-navy-900 text-sm">Architectural Design Experts</h3>
+            <p class="text-xs text-slate-500">Layout Master Plans, Building Bye-Laws &amp; Site Release Compliance</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. OFFICIAL CONSULTANCY SERVICE FEES & BANKING DETAILS (PAGE 9)       -->
+  <!-- ===================================================================== -->
+  <section id="pricing" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-civic-saffron">Transparent Fee Structure</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+          Consultancy Service Retainer Plans
+        </h2>
+        <p class="text-slate-600 text-base">
+          Select a duration-based retainer plan tailored to the complexity of your tax assessment, E-Swathu file, or appellate defense matter.
+        </p>
+      </div>
+
+      <!-- 5 Official Pricing Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        
+        <!-- 30 Days -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between hover:border-navy-800 hover:shadow-lg transition-all">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-slate-200 text-slate-700">Starter</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-3">30 Days</h3>
+            <div class="mt-3 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-navy-900">₹4,999</span>
+              <span class="text-xs font-semibold text-slate-500">+ GST</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-2">Ideal for initial document scrutiny, tax calculation audit &amp; statutory opinion.</p>
+          </div>
+          <button onclick="openRegistrationModal('30 Days Consultancy Plan', 4999)" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-900 font-semibold text-sm transition-colors cursor-pointer">
+            Select 30 Days
+          </button>
+        </div>
+
+        <!-- 90 Days (Popular) -->
+        <div class="rounded-2xl border-2 border-navy-900 bg-navy-900 text-white p-6 flex flex-col justify-between shadow-xl relative">
+          <span class="absolute -top-3 right-4 bg-civic-saffron text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Most Selected</span>
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-white/15 text-amber-300">Standard</span>
+            <h3 class="text-xl font-bold text-white mt-3">90 Days</h3>
+            <div class="mt-3 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-amber-400">₹9,999</span>
+              <span class="text-xs font-semibold text-slate-300">+ GST</span>
+            </div>
+            <p class="text-xs text-slate-300 mt-2">Complete E-Swathu Form 11A/11B resolution, drafting &amp; departmental representation.</p>
+          </div>
+          <button onclick="openRegistrationModal('90 Days Consultancy Plan', 9999)" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-civic-saffron hover:bg-orange-600 text-white font-semibold text-sm shadow transition-colors cursor-pointer">
+            Select 90 Days
+          </button>
+        </div>
+
+        <!-- 150 Days -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between hover:border-navy-800 hover:shadow-lg transition-all">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-blue-100 text-navy-900">Extended</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-3">150 Days</h3>
+            <div class="mt-3 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-navy-900">₹14,999</span>
+              <span class="text-xs font-semibold text-slate-500">+ GST</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-2">For multi-property portfolios, layout compliance &amp; appellate authority hearings.</p>
+          </div>
+          <button onclick="openRegistrationModal('150 Days Consultancy Plan', 14999)" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-900 font-semibold text-sm transition-colors cursor-pointer">
+            Select 150 Days
+          </button>
+        </div>
+
+        <!-- 270 Days -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between hover:border-navy-800 hover:shadow-lg transition-all">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-blue-100 text-navy-900">Institutional</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-3">270 Days</h3>
+            <div class="mt-3 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-navy-900">₹19,999</span>
+              <span class="text-xs font-semibold text-slate-500">+ GST</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-2">Ongoing defense support for Departmental Enquiries, Lokayukta &amp; K.A.T. cases.</p>
+          </div>
+          <button onclick="openRegistrationModal('270 Days Consultancy Plan', 19999)" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-900 font-semibold text-sm transition-colors cursor-pointer">
+            Select 270 Days
+          </button>
+        </div>
+
+        <!-- 360 Days -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between hover:border-navy-800 hover:shadow-lg transition-all">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-amber-100 text-amber-900">Annual</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-3">360 Days</h3>
+            <div class="mt-3 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-navy-900">₹24,999</span>
+              <span class="text-xs font-semibold text-slate-500">+ GST</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-2">Full-year enterprise &amp; industrial advisory, audit defense, and continuous representation.</p>
+          </div>
+          <button onclick="openRegistrationModal('360 Days Consultancy Plan', 24999)" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-900 font-semibold text-sm transition-colors cursor-pointer">
+            Select 360 Days
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Scope Note & Official Bank Remittance Panel (From PPTCS Brochure Page 9) -->
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Scope of Retainer -->
+        <div class="lg:col-span-7 bg-civic-cream border border-amber-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <h4 class="font-bold text-navy-900 text-base flex items-center gap-2">
+              <svg class="w-5 h-5 text-civic-saffron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              What Every Consultancy Retainer Includes
+            </h4>
+            <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+              The above fees include <strong>Registration &amp; Consultancy Services</strong>. Subject to standard terms and conditions, our panel provides expert support on:
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4 text-sm text-slate-700">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Legal Implication Assessments</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Outstanding Litigation Analysis</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Content &amp; Reply Strategy</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Statutory Document Review</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Official Petition Drafting</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-civic-saffron"></span> Departmental Representation</li>
+            </ul>
+          </div>
+          <p class="text-xs text-slate-500 mt-5 pt-3 border-t border-amber-200/70">
+            For fee clarifications, contact <strong>K. G. Jagadeesh (Managing Director)</strong> at <strong>080-23566390 / +91 99002 99000</strong>.
+          </p>
+        </div>
+
+        <!-- Official Bank Account Details Card -->
+        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Official Remittance Details</span>
+              <span class="text-xs bg-white/10 px-2.5 py-0.5 rounded text-slate-200">NEFT / RTGS / UPI</span>
+            </div>
+            <h4 class="text-lg font-bold mt-2">Karnataka Bank — Ramasandra Branch</h4>
+            <p class="text-xs text-slate-400 mt-0.5">A/C Name: PROPERTY AND PROPERTY TAX CONSULTANCY SERVICES</p>
+
+            <div class="mt-4 space-y-2.5 bg-slate-950/70 p-4 rounded-xl border border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[11px] uppercase text-slate-400 block">Account Number</span>
+                  <span id="bankAccNo" class="font-mono text-sm sm:text-base font-bold text-white tracking-wide">0682202400001701</span>
+                </div>
+                <button onclick="copyText('0682202400001701', 'Account Number')" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-amber-300 transition-colors cursor-pointer">
+                  Copy A/C
+                </button>
+              </div>
+
+              <div class="border-t border-slate-800 pt-2.5 flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[11px] uppercase text-slate-400 block">IFSC Code (Ramasandra, Bengaluru)</span>
+                  <span id="bankIfsc" class="font-mono text-sm sm:text-base font-bold text-white tracking-wide">KARB0000682</span>
+                </div>
+                <button onclick="copyText('KARB0000682', 'IFSC Code')" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-amber-300 transition-colors cursor-pointer">
+                  Copy IFSC
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-400 mt-4">
+            GSTIN: <span class="text-slate-200 font-mono">29BBFPJ1660N1ZB</span> • Official GST tax invoice issued upon fee confirmation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. OFFICE LOCATIONS & DIRECT CONSULTATION REQUEST FORM               -->
+  <!-- ===================================================================== -->
+  <section id="offices" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        
+        <!-- Left: Bengaluru Head Office & Branch Office -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-civic-blue">Bengaluru Offices</span>
+            <h2 class="font-serif text-3xl font-bold text-navy-900 mt-2">
+              Visit Our Advisory Centers
+            </h2>
+            <p class="text-sm text-slate-600 mt-2">
+              In-person document verification and consultations available by appointment at both our Nagarabhavi and Seshadripuram offices.
+            </p>
+          </div>
+
+          <!-- Head Office Card -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md text-xs font-bold uppercase bg-navy-900 text-amber-400">Head Office</span>
+              <a href="https://maps.google.com/?q=Nagarabhavi+2nd+Stage+Bengaluru+560072" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-civic-blue hover:underline">Open in Maps &nearr;</a>
+            </div>
+            <h3 class="font-bold text-navy-900 text-base">Nagarabhavi 2nd Stage, Bengaluru</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              #133, Ground Floor, 5th Block, Nagarabhavi 2nd Stage, Bengaluru – 560 072, Karnataka.
+            </p>
+          </div>
+
+          <!-- Branch Office Card -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md text-xs font-bold uppercase bg-civic-blue text-white">Branch Office</span>
+              <a href="https://maps.google.com/?q=Nagappa+Street+Seshadripuram+Bengaluru+560020" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-civic-blue hover:underline">Open in Maps &nearr;</a>
+            </div>
+            <h3 class="font-bold text-navy-900 text-base">Seshadripuram, Bengaluru</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              #8/2, 1st Floor, Nagappa St., Seshadripuram, Bengaluru – 560 020, Karnataka.
+            </p>
+          </div>
+
+          <!-- Direct Contact Box -->
+          <div class="bg-navy-900 text-white rounded-2xl p-6 space-y-3">
+            <h4 class="font-bold text-base text-amber-400">Direct Desk &amp; Correspondence</h4>
+            <div class="space-y-2 text-sm">
+              <p class="flex items-center gap-2.5">
+                <span class="text-slate-400 w-16">Landline:</span>
+                <a href="tel:08023566390" class="font-semibold hover:text-amber-300">080-23566390</a>
+              </p>
+              <p class="flex items-center gap-2.5">
+                <span class="text-slate-400 w-16">Mobile:</span>
+                <a href="tel:+919900299000" class="font-semibold hover:text-amber-300">+91 99002 99000</a>
+              </p>
+              <p class="flex items-center gap-2.5">
+                <span class="text-slate-400 w-16">Email:</span>
+                <a href="mailto:pptcsinfo@gmail.com" class="font-semibold hover:text-amber-300">pptcsinfo@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Official Consultation & Case Intake Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-md">
+            <div class="border-b border-slate-200 pb-4 mb-6">
+              <span class="text-xs font-bold uppercase tracking-wider text-civic-saffron">Step 2: Fill Out &amp; Register</span>
+              <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1">Request Official Consultancy &amp; Document Review</h3>
+              <p class="text-sm text-slate-600 mt-1">Submit your property or service matter details below to generate a priority consultation reference.</p>
+            </div>
+
+            <form id="consultationForm" onsubmit="handleConsultationSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="clientName" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">Applicant / Organization Name *</label>
+                  <input type="text" id="clientName" required placeholder="e.g., Ramesh Kumar / ABC Industries" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy-900 focus:outline-none" />
+                </div>
+                <div>
+                  <label for="clientPhone" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">Mobile / WhatsApp Number *</label>
+                  <input type="tel" id="clientPhone" required placeholder="+91 98XXX XXXXX" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy-900 focus:outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="clientDistrict" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">District / Taluk / Jurisdiction *</label>
+                  <input type="text" id="clientDistrict" required placeholder="e.g., Bengaluru Rural / Nelamangala GP" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy-900 focus:outline-none" />
+                </div>
+                <div>
+                  <label for="clientService" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">Required Service / Solution *</label>
+                  <select id="clientService" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-navy-900 focus:outline-none">
+                    <option value="Property Tax & Fees Calculation">Property Tax &amp; Fees Calculation</option>
+                    <option value="E-Swathu Form 11A & 11B Issues">E-Swathu Form 11A &amp; 11B Issues</option>
+                    <option value="Property Survey & Classifications">Property Survey &amp; Classifications</option>
+                    <option value="Property & Property Tax Records">Property &amp; Property Tax Records</option>
+                    <option value="Lay-out Plan Approval Procedure">Lay-out Plan Approval Procedure</option>
+                    <option value="K.A.T. & High Court Cases">K.A.T. &amp; High Court Cases</option>
+                    <option value="Departmental Enquiry Cases">Departmental Enquiry Cases</option>
+                    <option value="Lokayukta Enquiry Cases">Lokayukta Enquiry Cases</option>
+                    <option value="Appellate & Grievance Redressal Cases">Appellate &amp; Grievance Redressal Cases</option>
+                    <option value="Budget, Accounts & Audit System">Budget, Accounts &amp; Audit System</option>
+                    <option value="Workshops, Seminars & Publications">Workshops, Seminars &amp; Publications</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="clientPlan" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">Preferred Consultancy Retainer Duration</label>
+                <select id="clientPlan" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-navy-900 focus:outline-none">
+                  <option value="30 Days (₹4,999 + GST)">30 Days Plan — ₹4,999 + GST</option>
+                  <option value="90 Days (₹9,999 + GST)" selected>90 Days Plan — ₹9,999 + GST (Recommended)</option>
+                  <option value="150 Days (₹14,999 + GST)">150 Days Plan — ₹14,999 + GST</option>
+                  <option value="270 Days (₹19,999 + GST)">270 Days Plan — ₹19,999 + GST</option>
+                  <option value="360 Days (₹24,999 + GST)">360 Days Plan — ₹24,999 + GST</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="clientNotes" class="block text-xs font-semibold uppercase tracking-wide text-slate-700 mb-1.5">Brief Summary of Notice / Property Record / Case</label>
+                <textarea id="clientNotes" rows="3" placeholder="Mention Gram Panchayat/Municipality name, demand notice details, Form 11A/11B status, or enquiry stage..." class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy-900 focus:outline-none"></textarea>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
+                <button type="submit" class="w-full sm:w-auto flex-1 bg-navy-900 hover:bg-navy-800 text-white font-semibold py-3.5 px-6 rounded-xl shadow transition-all cursor-pointer">
+                  Submit &amp; Generate Reference Slip
+                </button>
+                <a href="mailto:pptcsinfo@gmail.com?subject=PPTCS%20Statutory%20Consultation%20Inquiry" class="w-full sm:w-auto text-center px-5 py-3.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-sm transition-colors">
+                  Email Directly
+                </a>
+              </div>
+            </form>
+
+            <!-- Instant Reference Confirmation Box (Revealed on Form Submit) -->
+            <div id="formConfirmationCard" class="hidden mt-6 bg-emerald-50 border border-emerald-200 rounded-xl p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Registration Slip Generated</span>
+                <span id="refTicketCode" class="font-mono text-xs font-bold bg-emerald-800 text-white px-2.5 py-1 rounded">PPTCS-2026-000</span>
+              </div>
+              <p id="refConfirmationText" class="text-sm text-emerald-950 leading-relaxed"></p>
+              <div class="flex flex-wrap gap-2.5 pt-1">
+                <a id="mailtoHandoffLink" href="mailto:pptcsinfo@gmail.com" class="inline-flex items-center gap-1.5 bg-navy-900 text-white text-xs font-semibold px-3.5 py-2 rounded-lg hover:bg-navy-800">
+                  Send Slip via Email to PPTCS
+                </a>
+                <button onclick="copyReferenceSlip()" class="inline-flex items-center gap-1.5 bg-white text-slate-800 border border-slate-300 text-xs font-semibold px-3.5 py-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                  Copy Reference Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 11. INSTITUTIONAL FOOTER                                              -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy-950 text-slate-300 border-t border-navy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-navy-800">
+        <!-- Brand & Registrations -->
+        <div class="space-y-3 lg:col-span-2">
+          <div class="flex items-center gap-2.5">
+            <span class="text-2xl font-extrabold text-white tracking-tight">PPTCS<sup class="text-xs text-amber-400">®</sup></span>
+            <span class="text-xs text-amber-400 font-semibold uppercase tracking-wider">Expertise Delivered</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Property &amp; Property Tax Consultancy Services — Registered statutory advisory, tax valuation, E-Swathu compliance, and administrative defense consultancy in Bengaluru, Karnataka.
+          </p>
+          <div class="pt-1 text-xs text-slate-400 space-y-1 font-mono">
+            <div>Regd No.: 30/73/CE/0182/2024</div>
+            <div>Udyam Regd. No.: UDYAM-KR-03-0560076</div>
+            <div>GST No.: 29BBFPJ1660N1ZB</div>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#about" class="hover:text-amber-400 transition-colors">About PPTCS &amp; Leadership</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">11 Key Solutions &amp; Services</a></li>
+            <li><a href="#team" class="hover:text-amber-400 transition-colors">Multidisciplinary Consulting Team</a></li>
+            <li><a href="#pricing" class="hover:text-amber-400 transition-colors">Consultancy Retainer Plans</a></li>
+            <li><a href="#offices" class="hover:text-amber-400 transition-colors">Bengaluru Office Locations</a></li>
+          </ul>
+        </div>
+
+        <!-- Official Contact -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Contact Desk</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Managing Director: <strong class="text-slate-200">K. G. Jagadeesh</strong></li>
+            <li>Phone: <a href="tel:08023566390" class="text-slate-200 hover:text-amber-400">080-23566390</a></li>
+            <li>Mobile: <a href="tel:+919900299000" class="text-slate-200 hover:text-amber-400">+91 99002 99000</a></li>
+            <li>Email: <a href="mailto:pptcsinfo@gmail.com" class="text-slate-200 hover:text-amber-400">pptcsinfo@gmail.com</a></li>
+            <li class="pt-1 text-xs text-slate-500">Nagarabhavi 2nd Stage &amp; Seshadripuram, Bengaluru</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2024–2026 Property &amp; Property Tax Consultancy Services (PPTCS). All rights reserved.</p>
+        <p>Statutory Advisory &amp; Compliance Consultancy • Karnataka, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 12. INTERACTIVE RETAINER REGISTRATION & PAYMENT MODAL                 -->
+  <!-- ===================================================================== -->
+  <div id="registrationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden my-8">
+      <!-- Modal Header -->
+      <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">PPTCS Official Registration</span>
+          <h3 id="modalPlanTitle" class="text-lg font-bold">90 Days Consultancy Plan</h3>
+        </div>
+        <button onclick="closeRegistrationModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white cursor-pointer" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-4">
+        <!-- Fee Summary Breakdown -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5 text-sm">
+          <div class="flex justify-between text-slate-600">
+            <span>Base Consultancy Fee:</span>
+            <span id="modalBaseFee" class="font-semibold text-slate-900">₹9,999</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>GST (18%):</span>
+            <span id="modalGstFee" class="font-semibold text-slate-900">₹1,800</span>
+          </div>
+          <div class="flex justify-between text-base font-bold text-navy-900 pt-2 border-t border-slate-200">
+            <span>Total Payable Amount:</span>
+            <span id="modalTotalFee" class="text-civic-terracotta">₹11,799</span>
+          </div>
+        </div>
+
+        <!-- Quick Registration Inputs -->
+        <div class="space-y-3">
+          <div>
+            <label for="modalName" class="block text-xs font-semibold uppercase text-slate-600 mb-1">Full Name / Entity Name *</label>
+            <input type="text" id="modalName" placeholder="Enter your full name" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-navy-900 focus:outline-none" />
+          </div>
+          <div>
+            <label for="modalPhone" class="block text-xs font-semibold uppercase text-slate-600 mb-1">Phone / WhatsApp Number *</label>
+            <input type="tel" id="modalPhone" placeholder="+91 98XXX XXXXX" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-navy-900 focus:outline-none" />
+          </div>
+        </div>
+
+        <!-- Bank Remittance Quick Copy -->
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs space-y-1.5">
+          <div class="font-bold text-navy-900">Karnataka Bank (Ramasandra Branch)</div>
+          <div class="flex items-center justify-between text-slate-700">
+            <span>A/C: <strong class="font-mono">0682202400001701</strong></span>
+            <button onclick="copyText('0682202400001701', 'Account Number')" class="text-civic-blue font-semibold hover:underline cursor-pointer">Copy</button>
+          </div>
+          <div class="flex items-center justify-between text-slate-700">
+            <span>IFSC: <strong class="font-mono">KARB0000682</strong></span>
+            <button onclick="copyText('KARB0000682', 'IFSC Code')" class="text-civic-blue font-semibold hover:underline cursor-pointer">Copy</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+          <button onclick="confirmModalRegistration()" class="flex-1 bg-navy-900 hover:bg-navy-800 text-white font-semibold py-3 px-4 rounded-xl shadow text-sm cursor-pointer">
+            Confirm &amp; Transfer to Form
+          </button>
+          <button onclick="closeRegistrationModal()" class="py-3 px-4 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50 cursor-pointer">
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 13. NON-INTRUSIVE TOAST NOTIFICATION BANNER                           -->
+  <!-- ===================================================================== -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-navy-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-xl border border-navy-700">
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTERACTIVITY (NO ALERT/CONFIRM, SAFE CLIPBOARD FALLBACK)  -->
+  <!-- ===================================================================== -->
+  <script>
+    // Track current language state ('en' or 'kn')
+    let currentLang = 'en';
+    let lastGeneratedSlipText = '';
+
+    // Bilingual content dictionary for cultural & institutional authenticity
+    const translations = {
+      en: {
+        toggleBtn: 'ಕನ್ನಡ ಆವೃತ್ತಿ (Kannada)',
+        brandSubtitle: 'Property & Property Tax Consultancy Services',
+        heroBadge: 'Karnataka Statutory Tax, E-Swathu & Administrative Legal Advisory',
+        heroTitle: 'Authoritative Counsel on <span class="text-amber-400">Property Tax</span>, E-Swathu &amp; Public Service Law',
+        heroDesc: 'Led by former RDPR department specialists, retired judges, and legal advisors—delivering precise capital-value tax assessments, Form 11A & 11B solutions, and defense representation before K.A.T., Lokayukta, and Appellate Authorities.',
+        aboutHeading: 'Bridging Public Administration, Statutory Law & Property Rights',
+        servicesHeading: 'Comprehensive Statutory Solutions & Services'
+      },
+      kn: {
+        toggleBtn: 'English Version (ಇಂಗ್ಲಿಷ್)',
+        brandSubtitle: 'ಆಸ್ತಿ ಮತ್ತು ಆಸ್ತಿ ತೆರಿಗೆ ಸಲಹಾ ಸೇವೆಗಳು (PPTCS)',
+        heroBadge: 'ಕರ್ನಾಟಕ ಶಾಸನಬದ್ಧ ಆಸ್ತಿ ತೆರಿಗೆ, ಇ-ಸ್ವತ್ತು ಮತ್ತು ಆಡಳಿತ ಕಾನೂನು ಸಲಹೆ',
+        heroTitle: '<span class="text-amber-400">ಆಸ್ತಿ ತೆರಿಗೆ</span>, ಇ-ಸ್ವತ್ತು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸೇವಾ ಕಾನೂನುಗಳ ಅಧಿಕೃತ ಸಲಹೆ',
+        heroDesc: 'ನಿವೃತ್ತ ಇಲಾಖಾ ಅಧಿಕಾರಿಗಳು, ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರು ಮತ್ತು ಕಾನೂನು ತಜ್ಞರ ನೇತೃತ್ವದಲ್ಲಿ—ಬಂಡವಾಳ ಮೌಲ್ಯ ಆಧಾರಿತ ಆಸ್ತಿ ತೆರಿಗೆ ಲೆಕ್ಕಾಚಾರ, ಫಾರ್ಮ್ 11A ಮತ್ತು 11B ಪರಿಹಾರಗಳು ಹಾಗೂ K.A.T. ಮತ್ತು ಲೋಕಾಯುಕ್ತ ಪ್ರಕರಣಗಳಿಗೆ ಸಮಗ್ರ ರಕ್ಷಣೆ.',
+        aboutHeading: 'ಸಾರ್ವಜನಿಕ ಆಡಳಿತ, ಕಾನೂನು ಮತ್ತು ಆಸ್ತಿ ಹಕ್ಕುಗಳ ನಡುವಿನ ಸೇತುವೆ',
+        servicesHeading: 'ಸಮಗ್ರ ಶಾಸನಬದ್ಧ ಪರಿಹಾರಗಳು ಮತ್ತು ಸೇವೆಗಳು'
+      }
+    };
+
+    /**
+     * Toggle between English and Kannada headline highlights
+     */
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'kn' : 'en';
+      const t = translations[currentLang];
+      document.getElementById('langToggleLabel').textContent = t.toggleBtn;
+      document.getElementById('brandSubtitle').textContent = t.brandSubtitle;
+      document.getElementById('heroBadge').textContent = t.heroBadge;
+      document.getElementById('heroTitle').innerHTML = t.heroTitle;
+      document.getElementById('heroDesc').textContent = t.heroDesc;
+      document.getElementById('aboutHeading').textContent = t.aboutHeading;
+      document.getElementById('servicesHeading').textContent = t.servicesHeading;
+      showToast(currentLang === 'kn' ? 'ಕನ್ನಡ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ' : 'Switched to English headings');
+    }
+
+    /**
+     * Toggle mobile navigation drawer
+     */
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    /**
+     * Interactive Hero Statutory Pathway Recommendation Engine
+     */
+    function updatePathwayRecommendation() {
+      const entity = document.getElementById('navEntity').value;
+      const issue = document.getElementById('navIssue').value;
+      const summaryEl = document.getElementById('pathwaySummary');
+      const badgeEl = document.getElementById('pathwayTierBadge');
+      const btnEl = document.getElementById('pathwayActionBtn');
+
+      let planName = '90-Day Retainer Plan';
+      let planAmount = 9999;
+      let text = '';
+
+      if (issue === 'legal_defense' || entity === 'official') {
+        planName = '270-Day Institutional Plan';
+        planAmount = 19999;
+        text = '<strong>Departmental, Lokayukta & K.A.T. Defense:</strong> Assigned to our Retired Judge, Retired Public Prosecutor & Inquiry Specialists for formal reply drafting and tribunal defense.';
+      } else if (entity === 'industry') {
+        planName = '360-Day Enterprise Plan';
+        planAmount = 24999;
+        text = '<strong>Industrial & Infrastructure Tax Audit:</strong> Chartered Accountants & Structural Engineers audit balance-sheet asset schedules, plinth areas, and Schedule-IV levies.';
+      } else if (issue === 'layout' || entity === 'developer') {
+        planName = '150-Day Extended Plan';
+        planAmount = 14999;
+        text = '<strong>Layout Approval & Bhoo Parivarthane Compliance:</strong> Architectural & Revenue Specialists verify site release orders, planning circulars, and unapproved layout rules.';
+      } else if (issue === 'tax_audit') {
+        planName = '30-Day Starter Audit Plan';
+        planAmount = 4999;
+        text = '<strong>Capital Value & PWD Depreciation Audit:</strong> Precision recalculation of property tax under Gram Swaraj & Section 45B Stamp Act guidance values to challenge excess demands.';
+      } else {
+        planName = '90-Day Standard Plan';
+        planAmount = 9999;
+        text = '<strong>E-Swathu & Swathu Vahi Verification:</strong> Our departmental software & revenue specialists audit Form 9/11A/11B records against RDPR circulars and draft formal representations.';
+      }
+
+      badgeEl.textContent = planName;
+      summaryEl.innerHTML = text;
+      btnEl.setAttribute('onclick', `openRegistrationModal('${planName}', ${planAmount})`);
+    }
+
+    /**
+     * Filter the 11 Key Solutions cards by category
+     */
+    function filterServices(category, clickedBtn) {
+      // Update active tab styling
+      document.querySelectorAll('.service-tab').forEach(btn => {
+        btn.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      clickedBtn.classList.remove('bg-slate-100', 'text-slate-700');
+      clickedBtn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+
+      // Show/Hide cards
+      document.querySelectorAll('.service-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    /**
+     * Smoothly scroll to the consultation form and pre-select the requested service
+     */
+    function prefillInquiry(serviceName) {
+      const selectEl = document.getElementById('clientService');
+      if (selectEl) {
+        selectEl.value = serviceName;
+      }
+      document.getElementById('offices').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Selected: ${serviceName}`);
+    }
+
+    /**
+     * Open the Retainer Registration & Fee Breakdown Modal
+     */
+    function openRegistrationModal(planTitle, baseAmount) {
+      const gst = Math.round(baseAmount * 0.18);
+      const total = baseAmount + gst;
+
+      document.getElementById('modalPlanTitle').textContent = planTitle;
+      document.getElementById('modalBaseFee').textContent = `₹${baseAmount.toLocaleString('en-IN')}`;
+      document.getElementById('modalGstFee').textContent = `₹${gst.toLocaleString('en-IN')}`;
+      document.getElementById('modalTotalFee').textContent = `₹${total.toLocaleString('en-IN')}`;
+
+      const modal = document.getElementById('registrationModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    /**
+     * Close the Retainer Registration Modal
+     */
+    function closeRegistrationModal() {
+      const modal = document.getElementById('registrationModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /**
+     * Transfer modal selections directly into the main registration form
+     */
+    function confirmModalRegistration() {
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const planTitle = document.getElementById('modalPlanTitle').textContent;
+
+      if (name) document.getElementById('clientName').value = name;
+      if (phone) document.getElementById('clientPhone').value = phone;
+
+      // Match plan dropdown option
+      const planSelect = document.getElementById('clientPlan');
+      for (let i = 0; i < planSelect.options.length; i++) {
+        if (planSelect.options[i].text.includes(planTitle.split(' ')[0])) {
+          planSelect.selectedIndex = i;
+          break;
+        }
+      }
+
+      closeRegistrationModal();
+      document.getElementById('offices').scrollIntoView({ behavior: 'smooth' });
+      showToast('Plan details pre-filled in registration form below');
+    }
+
+    /**
+     * Handle Consultation Form Submission & Generate Official Reference Slip
+     */
+    function handleConsultationSubmit(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const district = document.getElementById('clientDistrict').value.trim();
+      const service = document.getElementById('clientService').value;
+      const plan = document.getElementById('clientPlan').value;
+      const notes = document.getElementById('clientNotes').value.trim();
+
+      // Generate deterministic reference ticket code
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      const refCode = `PPTCS-KA-${randomNum}`;
+
+      document.getElementById('refTicketCode').textContent = refCode;
+      document.getElementById('refConfirmationText').innerHTML =
+        `Thank you, <strong>${name}</strong>. Your inquiry for <strong>${service}</strong> (${district}) under the <strong>${plan}</strong> has been logged under Reference ID <strong>${refCode}</strong>. You may now send this slip directly via email or quote this ID when calling <strong>080-23566390 / +91 99002 99000</strong>.`;
+
+      lastGeneratedSlipText =
+        `PPTCS CONSULTATION REGISTRATION SLIP\n` +
+        `Reference ID: ${refCode}\n` +
+        `Applicant: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Jurisdiction: ${district}\n` +
+        `Service: ${service}\n` +
+        `Selected Plan: ${plan}\n` +
+        `Notes: ${notes || 'N/A'}`;
+
+      const subject = encodeURIComponent(`[${refCode}] PPTCS Consultation - ${service} (${name})`);
+      const body = encodeURIComponent(lastGeneratedSlipText);
+      document.getElementById('mailtoHandoffLink').href = `mailto:pptcsinfo@gmail.com?subject=${subject}&body=${body}`;
+
+      document.getElementById('formConfirmationCard').classList.remove('hidden');
+      showToast(`Reference Slip ${refCode} generated`);
+    }
+
+    /**
+     * Copy generated reference slip to clipboard
+     */
+    function copyReferenceSlip() {
+      if (lastGeneratedSlipText) {
+        copyText(lastGeneratedSlipText, 'Reference Slip');
+      }
+    }
+
+    /**
+     * Safe clipboard copy using document.execCommand('copy') for iFrame compatibility
+     */
+    function copyText(textToCopy, label) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = textToCopy;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(`${label} copied to clipboard`);
+      } catch (err) {
+        showToast(`Unable to copy ${label}`);
+      }
+    }
+
+    /**
+     * Show non-intrusive toast notification
+     */
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toastBanner');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+  </script>
+</body>
+</html>
